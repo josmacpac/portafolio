@@ -11,6 +11,7 @@ html {
 }
 body {
   font-family: 'Montserrat', sans-serif;
+  font-size: 20px;
   line-height: 1.6;
   color: #fff;
   background: #0a0a0a;
@@ -574,7 +575,18 @@ header .container {
 .project-img {
   display: block;
   margin: 1.5rem auto; /* centra la imagen */
-  max-width: 200px;    /* tamaño máximo */
+  max-width: 800px;    /* tamaño máximo */
   height: auto;        /* mantiene proporción */
   border-radius: 12px;
+}
+
+
+.status span {
+  display: inline-block;
+  background: #ffcc00;
+  color: #333;
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 16px;
 }
